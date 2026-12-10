@@ -33,6 +33,7 @@ docker --version
 docker compose up -d
 docker ps
 docker exec -i churn_postgres psql -U churn_user -d churn_db < sql/schema.sql
+docker exec -i churn_postgres psql -U churn_user -d churn_db < sql/layers.sql
 ```
 
 ## БД
