@@ -46,8 +46,21 @@ python src/data/load_to_postgres.py
 uvicorn api.main:app --reload
 ```
 
+# Swagger 
+```
+http://localhost:8000/docs
+```
+
 ## Git
 ```
 git status
 git remote -v
+```
+
+# Тесты
+```
+pip install pytest httpx
+pytest tests/ -v
+pip install pytest-cov
+pytest tests/ --cov=api --cov=src --cov-report=term-missing
 ```
