@@ -1,6 +1,6 @@
 # ecommerce_dataset
 
-## 
+## Версия
 Python 3.14.0
 
 ## Установка окружения
@@ -46,7 +46,7 @@ python src/data/load_to_postgres.py
 uvicorn api.main:app --reload
 ```
 
-# Swagger 
+## Swagger 
 ```
 http://localhost:8000/docs
 ```
@@ -57,7 +57,7 @@ git status
 git remote -v
 ```
 
-# Тесты
+## Тесты
 ```
 pip install pytest httpx
 pytest tests/ -v
